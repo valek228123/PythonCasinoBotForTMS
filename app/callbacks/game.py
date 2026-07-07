@@ -1,0 +1,6 @@
+dice_callback = "dice_callback"
+basket_callback = "basket_callback"
+darts_callback = "darts_callback"
+football_callback = "football_callback"
+bowling_callback = "bowling_callback"
+slot_machine_callback = "slot_machine_callback"
