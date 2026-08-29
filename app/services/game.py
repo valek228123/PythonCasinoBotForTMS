@@ -1,11 +1,17 @@
-from ..services.users import get_user_by_id
-from ..callbacks.game import darts_callback, football_callback, bowling_callback, basket_callback, dice_callback, \
-    slot_machine_callback
-from ..texts.game import LOSE_GAME_TEXT, STAY_GAME_TEXT, WIN_GAME_TEXT
-from ..models import GamesModel
-from .balance import take_money_balance, add_money_balance
-from ..db.connector import async_session
+from ..callbacks.game import (
+    basket_callback,
+    bowling_callback,
+    darts_callback,
+    dice_callback,
+    football_callback,
+    slot_machine_callback,
+)
 from ..constants import EMOJI_MAP_MODEL
+from ..db.connector import async_session
+from ..models import GamesModel
+from ..services.users import get_user_by_id
+from ..texts.game import LOSE_GAME_TEXT, STAY_GAME_TEXT, WIN_GAME_TEXT
+from .balance import add_money_balance, take_money_balance
 
 
 async def slots_game(emoji_callback: str, user_id: int, bet_amount: int, dice_value: int) -> str:

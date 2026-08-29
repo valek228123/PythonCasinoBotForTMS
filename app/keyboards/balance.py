@@ -1,6 +1,13 @@
-from aiogram.utils.keyboard import InlineKeyboardBuilder, InlineKeyboardButton,InlineKeyboardMarkup
-from ..callbacks.balance import deposit_money_callback,withdrawal_money_callback,success_submit_deposit_callback,success_submit_withdrawal_callback
+from aiogram.utils.keyboard import InlineKeyboardButton, InlineKeyboardMarkup
+
+from ..callbacks.balance import (
+    deposit_money_callback,
+    success_submit_deposit_callback,
+    success_submit_withdrawal_callback,
+    withdrawal_money_callback,
+)
 from ..callbacks.general import cancel_callback
+
 
 def balance_keyboard():
     # keyboard = InlineKeyboardBuilder()

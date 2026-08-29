@@ -1,6 +1,13 @@
-from .callbacks.game import darts_callback, football_callback, bowling_callback, basket_callback, dice_callback, \
-    slot_machine_callback
 import enum
+
+from .callbacks.game import (
+    basket_callback,
+    bowling_callback,
+    darts_callback,
+    dice_callback,
+    football_callback,
+    slot_machine_callback,
+)
 
 EMOJI_MAP = {
     bowling_callback: "🎳",

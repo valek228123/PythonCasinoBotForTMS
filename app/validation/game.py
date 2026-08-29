@@ -1,4 +1,5 @@
-from ..texts.game import VALUE_ERROR_BET_TEXT,RANGE_ERROR_BET_TEXT
+from ..texts.game import RANGE_ERROR_BET_TEXT, VALUE_ERROR_BET_TEXT
+
 
 def validate_slot(msg_text: str, balance: float) -> tuple[bool, str, int | None]:
     text = ""

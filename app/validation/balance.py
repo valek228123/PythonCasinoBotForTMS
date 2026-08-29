@@ -1,6 +1,9 @@
-from aiogram import Bot
-from ..texts.balance import RANGE_ERROR_DEPOSIT_TEXT, VALUE_ERROR_DEPOSIT_TEXT, RANGE_ERROR_WITHDRAW_TEXT, \
-    VALUE_ERROR_WITHDRAW_TEXT
+from ..texts.balance import (
+    RANGE_ERROR_DEPOSIT_TEXT,
+    RANGE_ERROR_WITHDRAW_TEXT,
+    VALUE_ERROR_DEPOSIT_TEXT,
+    VALUE_ERROR_WITHDRAW_TEXT,
+)
 
 
 def validate_deposit(msg_text: str) -> tuple[bool, str, int | None]:
@@ -23,7 +26,7 @@ def validate_withdrawal(msg_text: str, balance: float) -> tuple[bool, str, int |
         if balance < withdrawal:
             text = RANGE_ERROR_WITHDRAW_TEXT.format(balance=balance)
             return False, text, None
-    except ValueError as ex:
+    except ValueError:
         text = VALUE_ERROR_WITHDRAW_TEXT
         return False, text, None
     return True, text, withdrawal

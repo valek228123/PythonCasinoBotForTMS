@@ -10,3 +10,24 @@ dependencies = [
     "dotenv>=0.9.9",
     "sqlalchemy>=2.0.51",
 ]
+
+[tool.ruff]
+line-length = 120
+lint.extend-select = [
+    # pycodestyle
+    "E",
+    # Pyflakes
+    "F",
+    # pyupgrade
+    "UP",
+    # flake8-bugbear
+    "B",
+    # flake8-simplify
+    "SIM",
+    # isort
+    "I",
+]
+lint.ignore = [
+    "E501",
+    "E402"
+]

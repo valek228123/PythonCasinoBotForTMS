@@ -1,13 +1,13 @@
 import asyncio
 
-from aiogram import Router, types, F
+from aiogram import F, Router, types
 from aiogram.filters import Command
 from aiogram.fsm.context import FSMContext
 
-from ..services.users import create_user, get_user_by_id,none_find_user
-from ..texts.general import START_TEXT
-from ..keyboards.general import create_start_keyboard
 from ..callbacks.general import cancel_callback
+from ..keyboards.general import create_start_keyboard
+from ..services.users import create_user, get_user_by_id, none_find_user
+from ..texts.general import START_TEXT
 
 router = Router()
 

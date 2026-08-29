@@ -1,8 +1,10 @@
-from sqlalchemy import select
-from ..models import UserModel
-from ..db.connector import async_session
 from aiogram import types
+from sqlalchemy import select
+
+from ..db.connector import async_session
+from ..models import UserModel
 from ..texts.general import NON_REGISTERED_TEXT
+
 
 async def get_user_by_id(id_: int) -> UserModel | None:
     user = select(UserModel).where(UserModel.id == id_)

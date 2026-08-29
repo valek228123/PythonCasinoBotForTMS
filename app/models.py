@@ -1,5 +1,6 @@
+from sqlalchemy import Enum, Float, ForeignKey, String
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
-from sqlalchemy import String, ForeignKey, Float, Enum
+
 from .constants import Slots
 
 

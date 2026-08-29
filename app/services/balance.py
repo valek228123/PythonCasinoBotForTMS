@@ -1,5 +1,5 @@
-from ..models import UserModel
 from ..db.connector import async_session
+from ..models import UserModel
 
 
 async def add_money_balance(user:UserModel,money_value:int) -> None:

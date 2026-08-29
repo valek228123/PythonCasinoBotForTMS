@@ -1,5 +1,6 @@
 from aiogram.utils.keyboard import InlineKeyboardBuilder, InlineKeyboardButton
-from ..callbacks.general import play_games_callback, balans_callback,cancel_callback
+
+from ..callbacks.general import balans_callback, cancel_callback, play_games_callback
 
 
 def create_start_keyboard():
